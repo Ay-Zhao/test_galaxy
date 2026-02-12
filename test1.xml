@@ -1,0 +1,23 @@
+<tool id="test1" name="test upload Galaxy" version="1.0.0">
+    <requirements>
+        <requirement type="package" version="4.3">r-base</requirement>
+    </requirements>
+
+    <command><![CDATA[
+        Rscript $script $input $output
+    ]]></command>
+
+    <inputs>
+        <param name="input" type="data" format="csv" label="Input CSV"/>
+    </inputs>
+
+    <outputs>
+        <data name="output" format="csv" label="Summary Output"/>
+    </outputs>
+
+    <configfiles>
+        <configfile name="script">
+            ## include your R code here or reference external file
+        </configfile>
+    </configfiles>
+</tool>
